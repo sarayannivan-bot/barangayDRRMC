@@ -213,7 +213,6 @@ body {
   color: var(--gov-gold-300);
 }
 
-/* Main Grid Layout */
 .main-layout {
   max-width: 1160px;
   margin: 24px auto;
@@ -231,7 +230,6 @@ body {
   gap: 24px;
 }
 
-/* Cards */
 .card {
   background-color: var(--white);
   border-radius: 8px;
@@ -430,7 +428,6 @@ a:focus {
   background-color: var(--slate-200);
 }
 
-/* Feedback Messages */
 .feedback-box {
   margin-top: 18px;
   padding: 15px;
@@ -530,7 +527,6 @@ a:focus {
   color: var(--slate-600);
 }
 
-
 .update-list {
   list-style: none;
   display: flex;
@@ -593,7 +589,6 @@ a:focus {
   color: var(--slate-600);
 }
 
-/* Contacts Section */
 .contact-list {
   display: flex;
   flex-direction: column;
@@ -663,7 +658,6 @@ a:focus {
   color: #94a3b8;
 }
 
-/* Mobile Responsive View */
 @media (max-width: 860px) {
   .main-layout {
     grid-template-columns: 1fr;

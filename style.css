@@ -86,7 +86,6 @@ body {
 .gov-hotline-pill a:hover {
   text-decoration: underline;
 }
-
 .site-header {
   background: linear-gradient(135deg, var(--gov-navy-900) 0%, var(--gov-navy-800) 100%);
   color: var(--white);

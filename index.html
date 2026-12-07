@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BDRRMC Official Disaster Preparedness & Relief Portal</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="gov-topbar">
+        <div class="gov-topbar-inner">
+            <span class="gov-tag">REPUBLIC OF THE PHILIPPINES • BARANGAY DRRMC OFFICIAL PORTAL</span>
+            <span class="gov-hotline-pill">24/7 Emergency: <a href="tel:911">911</a> / <a
+                    href="tel:09178001122">0917-800-1122</a></span>
+        </div>
+    </div>
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="header-brand">
+                <div class="official-seal" aria-hidden="true">
+                    <span>BDRRMC</span>
+                    <small>EST. 2025</small>
+                </div>
+                <div class="header-title-group">
+                    <div class="header-badges">
+                        <span class="status-badge"><span class="pulse-dot" aria-hidden="true"></span> Command Center
+                            Active</span>
+                        <span class="alert-badge">Alert Level 1 — Yellow Advisory</span>
+                    </div>
+                    <h1>Barangay Disaster Risk Reduction &amp; Management Portal</h1>
+                    <p>Official community request desk for household emergency kits, evacuation shelter status,
+                        preparedness essentials, and disaster advisories.</p>
+                </div>
+            </div>
+            <nav class="quick-nav" aria-label="Portal sections">
+                <a href="#request-section">Supply Request</a>
+                <a href="#advisories-section">Latest Updates</a>
+                <a href="#evacuation-section">Evacuation Centers</a>
+                <a href="#needs-section">Household Needs</a>
+                <a href="#hotlines-section">Emergency Hotlines</a>
+            </nav>
+        </div>
+    </header>
+    <main class="main-layout">
+
+        <div class="primary-column">
+
+            <section id="request-section" class="card form-section" aria-labelledby="formHeading">
+                <div class="section-header">
+                    <span class="eyebrow">Public Request Desk • Form DRR-01</span>
+                    <h2 id="formHeading">Emergency Supply Request Form</h2>
+                    <p>Submit household requests for survival kits or water packs. Limit: <strong>1 to 2 kits per
+                            household</strong> on today's date or later.</p>
+                </div>
+                <form id="disasterForm">
+                    <div class="form-group">
+                        <label for="residentName">Household Head Full Name</label>
+                        <input type="text" id="residentName" name="residentName" placeholder="e.g., Maria Santos Cruz"
+                            required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contactNumber">Active Mobile Number</label>
+                            <input type="tel" id="contactNumber" name="contactNumber" placeholder="e.g., 09171234567"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="purokZone">Purok / Street Zone</label>
+                            <select id="purokZone" name="purokZone" required>
+                                <option value="">-- Select Purok --</option>
+                                <option value="Purok 1 - Lowland Area">Purok 1 - Lowland Area</option>
+                                <option value="Purok 2 - Riverside">Purok 2 - Riverside</option>
+                                <option value="Purok 3 - Highway Side">Purok 3 - Highway Side</option>
+                                <option value="Purok 4 - Highland Area">Purok 4 - Highland Area</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="householdSize">Household Members Count</label>
+                            <input type="number" id="householdSize" name="householdSize" min="1" placeholder="e.g., 5"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="kitType">Emergency Supply Needed</label>
+                            <select id="kitType" name="kitType" required>
+                                <option value="">-- Choose supply type --</option>
+                                <option value="72-Hour Family Go-Bag">72-Hour Family Go-Bag</option>
+                                <option value="Clean Drinking Water Gallon Pack">Clean Drinking Water Gallon Pack
+                                </option>
+                                <option value="First Aid & Basic Medicine Kit">First Aid &amp; Basic Medicine Kit
+                                </option>
+                                <option value="Solar Flashlight & Radio Pack">Solar Flashlight &amp; Radio Pack</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="kitQuantity">Kits Requested (Max 2 per household)</label>
+                            <input type="number" id="kitQuantity" name="kitQuantity" min="1" placeholder="1 or 2"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="pickupDate">Preferred Pickup / Drop-off Date</label>
+                            <input type="date" id="pickupDate" name="pickupDate" required>
+                        </div>
+                    </div>
+                    <fieldset class="radio-fieldset">
+                        <legend>Delivery / Claim Method</legend>
+                        <div class="radio-group">
+                            <label class="radio-option" for="claimHall">
+                                <input type="radio" id="claimHall" name="claimMethod" value="Barangay Hall Pickup"
+                                    checked>
+                                <span>Barangay Hall Pickup (Distribution Desk)</span>
+                            </label>
+                            <label class="radio-option" for="claimDelivery">
+                                <input type="radio" id="claimDelivery" name="claimMethod"
+                                    value="Purok Leader Drop-off (Senior/PWD)">
+                                <span>Purok Leader Drop-off (Senior Citizen / PWD / Vulnerable)</span>
+                            </label>
+                        </div>
+                        <div id="dropoffNoteGroup" class="conditional-group hidden">
+                            <label for="dropoffNote">Senior / PWD ID or Drop-off Landmark</label>
+                            <input type="text" id="dropoffNote" name="dropoffNote"
+                                placeholder="e.g., OSCA/PWD ID # or near blue gate">
+                        </div>
+                    </fieldset>
+                    <button type="submit" class="submit-btn">Submit Official Request</button>
+                </form>
+                <div id="feedback" class="feedback-box" aria-live="polite"></div>
+                <button type="button" id="newRequestBtn" class="secondary-btn hidden">Submit Another Request</button>
+            </section>
+           
+            <section id="evacuation-section" class="card table-section" aria-labelledby="evacHeading">
+                <div class="section-header">
+                    <span class="eyebrow">Shelter &amp; Safety Allocation</span>
+                    <h2 id="evacHeading">Designated Evacuation Centers</h2>
+                    <p>Current shelter readiness and available family slots across the barangay.</p>
+                </div>
+                <div class="table-wrap">
+                    <table class="gov-table">
+                        <thead>
+                            <tr>
+                                <th>Evacuation Site</th>
+                                <th>Assigned Zones</th>
+                                <th>Status</th>
+                                <th>Capacity</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Barangay Covered Court</strong></td>
+                                <td>Purok 1 &amp; Purok 2</td>
+                                <td><span class="status-pill open">Open</span></td>
+                                <td class="mono-cell">120 / 200</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Barangay Elem. School (Bldg A)</strong></td>
+                                <td>Purok 2 &amp; Purok 3</td>
+                                <td><span class="status-pill open">Open</span></td>
+                                <td class="mono-cell">85 / 250</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Multi-Purpose Hall Annex</strong></td>
+                                <td>Senior / PWD / Medical</td>
+                                <td><span class="status-pill standby">Priority Standby</span></td>
+                                <td class="mono-cell">20 / 60</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="needs-section" class="card needs-section" aria-labelledby="needsHeading">
+                <div class="section-header">
+                    <span class="eyebrow">Household Readiness Standards</span>
+                    <h2 id="needsHeading">Essential Household Needs &amp; Go-Bag Guide</h2>
+                    <p>Core items every family should prepare ahead of severe weather, flooding, or power outages.</p>
+                </div>
+                <div class="needs-grid">
+                    <div class="need-box">
+                        <h3>Water &amp; Hydration</h3>
+                        <p>At least 3 liters of safe drinking water per person per day, plus clean storage containers
+                            and purification tablets.</p>
+                    </div>
+                    <div class="need-box">
+                        <h3>Food &amp; Nutrition</h3>
+                        <p>Ready-to-eat canned goods, high-energy biscuits, rice/noodles, manual can opener, and
+                            infant/elderly food if needed.</p>
+                    </div>
+                    <div class="need-box">
+                        <h3>Lighting, Power &amp; Comms</h3>
+                        <p>Flashlights, whistle, battery/solar radio, charged power banks, spare batteries, and
+                            candles/matches in waterproof pouch.</p>
+                    </div>
+                    <div class="need-box">
+                        <h3>Medical &amp; Vital Documents</h3>
+                        <p>First aid kit, maintenance medicines, face masks, hygiene items, and zip-sealed copies of
+                            IDs, birth certificates, and titles.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <aside class="sidebar">
+            <section id="advisories-section" class="card updates-section" aria-labelledby="updatesHeading">
+                <div class="section-header">
+                    <div class="header-split">
+                        <span class="eyebrow">Official Bulletins</span>
+                        <span class="update-timestamp">Dec 07, 2026 • 2:00 PM</span>
+                    </div>
+                    <h2 id="updatesHeading">Latest Community Updates</h2>
+                </div>
+                <ul class="update-list">
+                    <li class="update-item alert-high">
+                        <span class="tag tag-warning">Weather Advisory</span>
+                        <h3>Heavy Rainfall &amp; Creek Water Level Watch</h3>
+                        <p>Residents in Purok 1 and Purok 2 are advised to monitor water levels and prepare go-bags for
+                            early movement.</p>
+                    </li>
+                    <li class="update-item">
+                        <span class="tag tag-info">Relief Stock</span>
+                        <h3>Emergency Kits &amp; Water Packs Available</h3>
+                        <p>150 family survival kits and 200 clean water packs are staged at the Barangay Hall
+                            distribution desk.</p>
+                    </li>
+                    <li class="update-item">
+                        <span class="tag tag-neutral">Power &amp; Health</span>
+                        <h3>Charging Station &amp; First Aid Post Active</h3>
+                        <p>Mobile charging and basic medical checkups are available at the Barangay Hall operations
+                            center.</p>
+                    </li>
+                </ul>
+            </section>
+            <section id="hotlines-section" class="card contact-section" aria-labelledby="contactHeading">
+                <div class="section-header">
+                    <span class="eyebrow">Emergency Dispatch &amp; Office</span>
+                    <h2 id="contactHeading">Official Contacts &amp; Hotlines</h2>
+                    <p>Direct contact lines for rescue, medical response, and supply coordination.</p>
+                </div>
+                <div class="contact-list">
+                    <div class="contact-card urgent-contact">
+                        <span class="contact-label">Barangay Rescue &amp; DRRMC (24/7)</span>
+                        <a href="tel:09178001122" class="contact-link hotline-num">0917-800-1122</a>
+                        <span class="contact-sub hotline-num">Office Trunkline: (02) 8123-4567</span>
+                    </div>
+                    <div class="contact-card">
+                        <span class="contact-label">City / Municipal DRRMO Operations</span>
+                        <a href="tel:09985550911" class="contact-link hotline-num">0998-555-0911</a>
+                    </div>
+                    <div class="contact-card">
+                        <span class="contact-label">National Emergency &amp; Red Cross</span>
+                        <a href="tel:911" class="contact-link hotline-num">911</a>
+                        <span class="contact-sub hotline-num">Philippine Red Cross: 143</span>
+                    </div>
+                    <div class="contact-card">
+                        <span class="contact-label">Barangay Hall &amp; Relief Desk</span>
+                        <span class="contact-sub">Gov. Drive, Barangay Center • Mon–Sun, 6:00 AM – 6:00 PM</span>
+                        <span class="contact-sub">Email: bdrrmc.official@barangay-portal.gov.ph</span>
+                    </div>
+                </div>
+            </section>
+        </aside>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p><strong>Barangay Disaster Risk Reduction and Management Committee (BDRRMC)</strong> • Official Citizen
+                Preparedness &amp; Relief Service</p>
+            <p class="footer-note">For life-threatening emergencies, call <strong>911</strong> or proceed to the nearest
+                designated evacuation shelter.</p>
+        </div>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+
+</html>
